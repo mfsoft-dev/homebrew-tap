@@ -1,6 +1,6 @@
 cask "mfcommander" do
-  version "0.7.0"
-  sha256 "11b0264abf0fc514130a223972ef9a1f0904c4ca06814180a737561f02462bf9"
+  version "0.7.1"
+  sha256 "09cff9adf77eb213d07e221790e984ecc1c1828c345e81748cad86ae0918dc2e"
 
   url "https://github.com/mfsoft-dev/mfcommander-dist/releases/download/v#{version}/MFCommander-#{version}.dmg"
   name "MFCommander"
